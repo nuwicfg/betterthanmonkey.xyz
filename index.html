@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeka ve Şaşırtmaca Soruları</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" class="scroll-progress"></div>
+    
+    <div class="container">
+        <div class="header">
+            <button id="theme-toggle" class="theme-toggle" aria-label="Temayı Değiştir">🌙</button>
+            <h1>Zeka ve Şaşırtmaca Soruları</h1>
+            <p class="subtitle">Bu listede beynini yakacak mantık ve şaşırtmaca soruları var.</p>
+        </div>
+
+        <!-- Zeka Evrim Kartı -->
+        <div id="evolution-card" class="evolution-card">
+            <div class="evo-header">
+                Zeka Seviyen: <span id="current-rank">Amip 🦠</span>
+                <button id="reset-btn" class="reset-btn" title="İlerlemeyi Sıfırla">🔄</button>
+            </div>
+            <div class="evo-progress-container">
+                <div id="evo-progress-bar" class="evo-progress-bar"></div>
+            </div>
+            <div class="evo-footer">Toplam Doğru: <span id="correct-count">0</span> / 100+</div>
+        </div>
+
+        <div class="controls-container">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Sorularda ara (örn: elma, kedi)...">
+            </div>
+            <button id="random-btn" class="minimal-btn outline">🎲 Rastgele</button>
+        </div>
+
+        <div class="tabs-container">
+            <button class="tab-btn active" data-category="all">Hepsi</button>
+            <button class="tab-btn" data-category="Mantık">Mantık</button>
+            <button class="tab-btn" data-category="Şaşırtmaca">Şaşırtmaca</button>
+            <button class="tab-btn" data-category="Kelime Oyunu">Kelime Oyunu</button>
+            <button id="fav-filter-btn" class="tab-btn fav-tab">❤️ Favoriler</button>
+        </div>
+
+        <div id="questions-list">
+            <!-- Sorular Javascript ile buraya yüklenecek -->
+        </div>
+
+        <!-- Arama Boş Durumu (Empty State) -->
+        <div id="empty-state" class="empty-state hidden">
+            <div class="empty-icon">🙈</div>
+            <h2>Böyle bir soru bulamadık</h2>
+            <p>Başka bir kelimeyle aramayı denemeye ne dersin?</p>
+        </div>
+    </div>
+
+    <!-- Toast Bildirimi -->
+    <div id="toast" class="toast">Soru panoya kopyalandı! 📋</div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" title="Yukarı Çık">⬆️</button>
+
+    <script src="app.js"></script>
+</body>
+</html>
